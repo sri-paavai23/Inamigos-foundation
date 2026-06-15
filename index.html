@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="InAmigos Foundation - A registered Section 8 non-profit NGO based in India. Empowering communities through environmental projects, child education, skill development, and women empowerment.">
+  <title>InAmigos Foundation | Uniting Minds for Change</title>
+  
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom CSS Styles -->
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- Custom JS Scripts (deferred for performance) -->
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- Sticky Header & Navigation -->
+  <header class="header" id="header-nav">
+    <div class="container nav-container">
+      <a href="#home" class="logo" id="logo-link">
+        <img src="assets/logo.png" alt="InAmigos Foundation Logo">
+        <span style="display: flex; flex-direction: column; line-height: 1;">InAmigos <small style="font-size: 0.65rem; font-weight: 600; opacity: 0.8; letter-spacing: 0.5px;">Foundation</small></span>
+      </a>
+      
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links" id="menu-links">
+          <li><a href="#home" class="active" id="nav-home">Home</a></li>
+          <li><a href="#about" id="nav-about">About Us</a></li>
+          <li><a href="#projects" id="nav-projects">Projects</a></li>
+          <li><a href="#impact" id="nav-impact">Impact</a></li>
+          <li><a href="#gallery" id="nav-gallery">Gallery</a></li>
+          <li><a href="#get-involved" id="nav-get-involved">Get Involved</a></li>
+          <li><a href="#contact" id="nav-contact">Contact</a></li>
+          <!-- Mobile CTA link -->
+          <li><a href="#get-involved" class="btn btn-primary nav-cta-mobile" style="display: none;" id="nav-cta-mob">Join Us</a></li>
+        </ul>
+      </nav>
+      
+      <div class="nav-cta">
+        <a href="#get-involved" class="btn btn-primary" id="header-cta-btn">Join Us</a>
+      </div>
+      
+      <button class="hamburger" aria-label="Toggle Navigation Menu" id="hamburger-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-text reveal">
+          <div class="hero-badge">
+            <i class="fa-solid fa-circle-check" style="color: var(--accent-color);"></i>
+            <span>Uniting Minds for Change</span>
+          </div>
+          <h1 class="hero-title">
+            Igniting Aspirations, <br><span>Empowering Humanity</span>
+          </h1>
+          <p class="hero-desc">
+            InAmigos Foundation is dedicated to bringing positive societal change by uniting passionate individuals. Through ecological conservation, skill training, student mentorship, and women empowerment initiatives, we build roads to dignity and self-sufficiency.
+          </p>
+          <div class="hero-btns">
+            <a href="#get-involved" class="btn btn-accent" id="hero-volunteer-btn">Volunteer Now <i class="fa-solid fa-arrow-right"></i></a>
+            <a href="#about" class="btn btn-secondary" id="hero-learn-btn">Learn More</a>
+          </div>
+        </div>
+        
+        <div class="hero-image-wrapper reveal" style="transition-delay: 0.15s;">
+          <div class="hero-image">
+            <img src="assets/hero_banner.png" alt="InAmigos Foundation Volunteers planting trees and supporting community welfare">
+          </div>
+          <!-- Floating interactive-feeling overlay card -->
+          <div class="hero-glow-card float-anim" id="hero-floating-card">
+            <div class="hero-glow-icon">
+              <i class="fa-solid fa-heart"></i>
+            </div>
+            <div class="hero-glow-text">
+              <h4>Make an Impact</h4>
+              <p>Volunteering & Internships</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Us Section -->
+  <section class="section section-bg-white" id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-badge">About Our NGO</span>
+        <h2 class="section-title">Who We Are</h2>
+        <p class="section-subtitle">Driven by the core value of "Humanity," we build paths for underprivileged students and women to pursue lives of independence and purpose.</p>
+      </div>
+      
+      <div class="about-grid">
+        <div class="about-content reveal">
+          <h3>Making a Difference Since 2020</h3>
+          <p>
+            Founded on September 23, 2020, and based out of Bilaspur, Chhattisgarh, the InAmigos Foundation is a registered Section 8 company. We believe in the power of united action to address pressing grassroot issues. 
+          </p>
+          <p>
+            We empower youth through training, workshops, and certified internships (certified through platforms like AICTE), providing them with real-world leadership exposure. Concurrently, our volunteer networks implement environmental campaigns, support children in slum communities, and help women achieve financial autonomy.
+          </p>
+          <a href="#get-involved" class="btn btn-primary" id="about-join-btn">Become a Part of Us</a>
+        </div>
+        
+        <div class="about-goals">
+          <div class="goal-card reveal" id="about-mission-card">
+            <div class="goal-icon">
+              <i class="fa-solid fa-bullseye"></i>
+            </div>
+            <h4>Our Mission</h4>
+            <p>To unite individuals to resolve social problems by fostering environmental protection, facilitating youth training, promoting child education, and building women self-reliance projects.</p>
+          </div>
+          
+          <div class="goal-card vision reveal" style="transition-delay: 0.1s;" id="about-vision-card">
+            <div class="goal-icon">
+              <i class="fa-solid fa-eye"></i>
+            </div>
+            <h4>Our Vision</h4>
+            <p>To ignite dreams and guide students, women, and underserved communities on a clear journey towards financial independence, mental growth, and shared respect.</p>
+          </div>
+        </div>
+      </div>
+      
+      <h3 class="about-values-title reveal">Our Core Values</h3>
+      <div class="values-grid">
+        <div class="value-card reveal" id="value-compassion">
+          <div class="value-icon"><i class="fa-solid fa-hand-holding-heart"></i></div>
+          <h4>Compassion</h4>
+          <p>Approaching all communities and animals with profound empathy and a commitment to ease their struggles.</p>
+        </div>
+        
+        <div class="value-card reveal" style="transition-delay: 0.1s;" id="value-inclusion">
+          <div class="value-icon"><i class="fa-solid fa-users"></i></div>
+          <h4>Inclusion</h4>
+          <p>Creating shared platforms where young volunteers and beneficiaries of all backgrounds work as equals.</p>
+        </div>
+        
+        <div class="value-card reveal" style="transition-delay: 0.2s;" id="value-integrity">
+          <div class="value-icon"><i class="fa-solid fa-shield-halved"></i></div>
+          <h4>Integrity</h4>
+          <p>Maintaining honest operations, clear campaign actions, and dedication to our registered directives.</p>
+        </div>
+        
+        <div class="value-card reveal" style="transition-delay: 0.3s;" id="value-empowerment">
+          <div class="value-icon"><i class="fa-solid fa-up-long"></i></div>
+          <h4>Empowerment</h4>
+          <p>Equipping individuals with modern skills, educational kits, and channels so they dictate their own growth.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ongoing Projects Section -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-badge">Key Initiatives</span>
+        <h2 class="section-title">Our Ongoing Projects</h2>
+        <p class="section-subtitle">We organize targeted drives and systematic campaigns to bring observable benefits to our environment, students, and society.</p>
+      </div>
+      
+      <div class="projects-grid">
+        <!-- Project 1: Prakriti -->
+        <div class="project-card reveal" id="proj-prakriti">
+          <div class="project-img-wrapper">
+            <span class="project-tag">Eco-Restoration</span>
+            <img src="assets/project_prakriti.png" alt="Tree planting drive during Project Prakriti">
+          </div>
+          <div class="project-body">
+            <h3>Project Prakriti</h3>
+            <p>Our environmental preservation program, focused on restoring local green covers, reducing plastic pollution, and educating the public about recycling and conservation.</p>
+            <div class="project-details">
+              <div class="detail-row">
+                <i class="fa-solid fa-leaf"></i>
+                <span><strong>Objectives:</strong> Organizing clean-up campaigns, lake restorations, and community sapling drives.</span>
+              </div>
+              <div class="detail-row">
+                <i class="fa-solid fa-chart-line"></i>
+                <span><strong>Impact:</strong> 4,200+ trees planted across community areas, fostering environmental responsibility.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Project 2: Vikas -->
+        <div class="project-card reveal" style="transition-delay: 0.1s;" id="proj-vikas">
+          <div class="project-img-wrapper">
+            <span class="project-tag">Skill Training</span>
+            <img src="assets/project_vikas.png" alt="Skill training sessions and digital literacy classes">
+          </div>
+          <div class="project-body">
+            <h3>Project Vikas</h3>
+            <p>A professional enrichment program offering certified skill development workshops, digital literacy, and coordinator mentorship for university students.</p>
+            <div class="project-details">
+              <div class="detail-row">
+                <i class="fa-solid fa-briefcase"></i>
+                <span><strong>Objectives:</strong> Guiding career-building tasks, soft-skill courses, and structural internship roles.</span>
+              </div>
+              <div class="detail-row">
+                <i class="fa-solid fa-award"></i>
+                <span><strong>Impact:</strong> Mentored 1,200+ students, helping them secure key career skills and certifications.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Project 3: Udaan -->
+        <div class="project-card reveal" id="proj-udaan">
+          <div class="project-img-wrapper">
+            <span class="project-tag">Women Autonomy</span>
+            <img src="assets/project_udaan.png" alt="Indian women learning vocational crafts under Project Udaan">
+          </div>
+          <div class="project-body">
+            <h3>Project Udaan</h3>
+            <p>Designed to uplift women in low-income backgrounds by providing them with specialized vocational skills that enable financial self-reliance.</p>
+            <div class="project-details">
+              <div class="detail-row">
+                <i class="fa-solid fa-female"></i>
+                <span><strong>Objectives:</strong> Hosting tailoring, sewing, stitching, handloom craft, and fundamental financial classes.</span>
+              </div>
+              <div class="detail-row">
+                <i class="fa-solid fa-wallet"></i>
+                <span><strong>Impact:</strong> 400+ girls and women empowered through structural vocational skills training.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Project 4: BachpanShala -->
+        <div class="project-card reveal" style="transition-delay: 0.1s;" id="proj-bachpanshala">
+          <div class="project-img-wrapper">
+            <span class="project-tag">Child Education</span>
+            <img src="assets/project_bachpanshala.png" alt="Children studying in a BachpanShala center with volunteer support">
+          </div>
+          <div class="project-body">
+            <h3>BachpanShala</h3>
+            <p>Our flagship child welfare project, targeting kids living in municipal slums to ensure they receive academic help and basic stationery resources.</p>
+            <div class="project-details">
+              <div class="detail-row">
+                <i class="fa-solid fa-graduation-cap"></i>
+                <span><strong>Objectives:</strong> Free academic tuitions, hygiene kits, stationary distributions, and hobby workshops.</span>
+              </div>
+              <div class="detail-row">
+                <i class="fa-solid fa-face-smile"></i>
+                <span><strong>Impact:</strong> Supplied notebooks, pencils, and quality educational coaching to 1,100+ children.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 5: Jeev -->
+        <div class="project-card reveal" style="transition-delay: 0.2s;" id="proj-jeev">
+          <div class="project-img-wrapper">
+            <span class="project-tag">Animal Welfare</span>
+            <img src="assets/project_jeev.png" alt="Stray dog care and feeding drive during Project Jeev">
+          </div>
+          <div class="project-body">
+            <h3>Project Jeev</h3>
+            <p>Our dedicated campaign to support street animals by providing nutritious feeding, medical care, and creating community awareness about co-existence and compassion.</p>
+            <div class="project-details">
+              <div class="detail-row">
+                <i class="fa-solid fa-paw"></i>
+                <span><strong>Objectives:</strong> Organizing vaccination camps, emergency medical support, and regular stray feeding routes.</span>
+              </div>
+              <div class="detail-row">
+                <i class="fa-solid fa-heart-pulse"></i>
+                <span><strong>Impact:</strong> Provided medical relief, vaccination, and food support to 5,000+ street animals.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Social Impact Section (Statistics Banner) -->
+  <section class="impact-banner" id="impact">
+    <div class="container">
+      <div class="impact-grid">
+        <div class="stat-item">
+          <h3 class="counter" data-target="1100" data-suffix="+">0</h3>
+          <p>Children Educated</p>
+        </div>
+        <div class="stat-item">
+          <h3 class="counter" data-target="4200" data-suffix="+">0</h3>
+          <p>Trees Planted</p>
+        </div>
+        <div class="stat-item">
+          <h3 class="counter" data-target="400" data-suffix="+">0</h3>
+          <p>Girls Empowered</p>
+        </div>
+        <div class="stat-item">
+          <h3 class="counter" data-target="5000" data-suffix="+">0</h3>
+          <p>Animals Helped</p>
+        </div>
+      </div>
+      
+      <div class="impact-highlights">
+        <div class="highlight-box reveal">
+          <h4><i class="fa-solid fa-graduation-cap"></i> Educational & Skill Empowerment</h4>
+          <p>
+            By coordinating our internship schedules with platforms such as AICTE, InAmigos provides structured learning pathways. Undergraduates receive tasks in content curation, graphic designing, and campaign coordination. This helps students gain crucial social perspectives while building critical corporate communication portfolios.
+          </p>
+        </div>
+        
+        <div class="highlight-box reveal" style="transition-delay: 0.1s;">
+          <h4><i class="fa-solid fa-people-carry-box"></i> Comprehensive Community Relief</h4>
+          <p>
+            We organize local distribution drives targeting vulnerable families living in temporary camps. We supply winter wear, clean water jars, basic groceries, and sanitary products. Additionally, through Project Jeev, we foster animal care initiatives, teaching youth to construct bird feeders and feeding stray animals.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section class="section section-bg-white" id="gallery">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-badge">Visual Gallery</span>
+        <h2 class="section-title">NGO Activities in Frame</h2>
+        <p class="section-subtitle">Real moments captured during our volunteer gatherings, education camps, and environmental cleaning campaigns.</p>
+      </div>
+      
+      <div class="gallery-grid">
+        <div class="gallery-item reveal" id="gal-item-1">
+          <img src="assets/hero_banner.png" alt="Volunteers plantation project">
+          <div class="gallery-overlay">
+            <h4>Volunteers Plantation Drive</h4>
+            <p>Project Prakriti</p>
+          </div>
+        </div>
+        
+        <div class="gallery-item reveal" style="transition-delay: 0.1s;" id="gal-item-2">
+          <img src="assets/project_vikas.png" alt="Career development workshop">
+          <div class="gallery-overlay">
+            <h4>Career Mentorship Training</h4>
+            <p>Project Vikas</p>
+          </div>
+        </div>
+        
+        <div class="gallery-item reveal" style="transition-delay: 0.2s;" id="gal-item-3">
+          <img src="assets/project_udaan.png" alt="Tailoring training for women autonomy">
+          <div class="gallery-overlay">
+            <h4>Self-Reliance Craft Sessions</h4>
+            <p>Project Udaan</p>
+          </div>
+        </div>
+        
+        <div class="gallery-item reveal" id="gal-item-4">
+          <img src="assets/project_bachpanshala.png" alt="Children receiving school books">
+          <div class="gallery-overlay">
+            <h4>Primary Study Program</h4>
+            <p>BachpanShala</p>
+          </div>
+        </div>
+        
+        <div class="gallery-item reveal" style="transition-delay: 0.1s;" id="gal-item-5">
+          <img src="assets/project_prakriti.png" alt="Ecological clean up drive">
+          <div class="gallery-overlay">
+            <h4>Ecological Restoration Actions</h4>
+            <p>Environmental Conservation</p>
+          </div>
+        </div>
+        
+        <div class="gallery-item reveal" style="transition-delay: 0.2s;" id="gal-item-6">
+          <img src="assets/hero_banner.png" style="filter: brightness(0.9) contrast(1.1) saturate(1.15);" alt="Core volunteer group photo">
+          <div class="gallery-overlay">
+            <h4>Core Volunteer Team</h4>
+            <p>Humanity First</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Get Involved Section (Interactive Tabs) -->
+  <section class="section" id="get-involved">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-badge">How to Help</span>
+        <h2 class="section-title">Support Our Cause</h2>
+        <p class="section-subtitle">We believe everyone can contribute. Choose a way to engage that matches your goals and help us expand our social outreach.</p>
+      </div>
+      
+      <div class="involvement-container reveal" id="involve-tabs-wrapper">
+        <div class="tab-headers">
+          <button class="tab-btn active" data-tab="tab-volunteer" id="tab-btn-vol">Volunteering</button>
+          <button class="tab-btn" data-tab="tab-intern" id="tab-btn-intern">Internship Programs</button>
+          <button class="tab-btn" data-tab="tab-partner" id="tab-btn-partner">Partnership Options</button>
+        </div>
+        
+        <!-- Tab: Volunteer -->
+        <div class="tab-pane active" id="tab-volunteer">
+          <div class="tab-content-grid">
+            <div class="tab-text">
+              <h3>Become an Active Voice</h3>
+              <p>
+                As an InAmigos volunteer, you work at the front lines of change. From planting saplings to helping organize blanket distributions or teaching children in our BachpanShala, your energy creates direct local relief.
+              </p>
+              <div class="tab-features">
+                <div class="feature-item">
+                  <i class="fa-solid fa-circle-check"></i>
+                  <div>
+                    <h5>Flexible Hours</h5>
+                    <p>Contribute on weekends or during specific holiday projects based on your convenience.</p>
+                  </div>
+                </div>
+                <div class="feature-item">
+                  <i class="fa-solid fa-circle-check"></i>
+                  <div>
+                    <h5>Recognition & Networks</h5>
+                    <p>Earn an official volunteer certificate and connect with like-minded peers across colleges.</p>
+                  </div>
+                </div>
+              </div>
+              <a href="#contact" class="btn btn-primary" id="vol-apply-btn">Register as Volunteer</a>
+            </div>
+            <div class="tab-image">
+              <img src="assets/project_prakriti.png" alt="Volunteer planting a sapling">
+            </div>
+          </div>
+        </div>
+        
+        <!-- Tab: Internships -->
+        <div class="tab-pane" id="tab-intern">
+          <div class="tab-content-grid">
+            <div class="tab-text">
+              <h3>Gain Professional Social Experience</h3>
+              <p>
+                InAmigos Foundation provides structured, remote, and hybrid internships for college undergraduates. Our internships are highly valued for their focus on soft skills, professional accountability, and social alignment. We coordinate opportunities on AICTE internship channels.
+              </p>
+              <div class="tab-features">
+                <div class="feature-item">
+                  <i class="fa-solid fa-circle-check"></i>
+                  <div>
+                    <h5>Valuable Profiles</h5>
+                    <p>Roles include Social Media Marketing, Graphic Design, Content Writing, and Event Coordination.</p>
+                  </div>
+                </div>
+                <div class="feature-item">
+                  <i class="fa-solid fa-circle-check"></i>
+                  <div>
+                    <h5>Coordinators & LORs</h5>
+                    <p>Receive feedback from coordinators and eligible candidates earn a Letter of Recommendation.</p>
+                  </div>
+                </div>
+              </div>
+              <a href="#contact" class="btn btn-primary" id="intern-apply-btn">Apply for Internship</a>
+            </div>
+            <div class="tab-image">
+              <img src="assets/project_vikas.png" alt="Students learning together on laptops">
+            </div>
+          </div>
+        </div>
+        
+        <!-- Tab: Partnership -->
+        <div class="tab-pane" id="tab-partner">
+          <div class="tab-content-grid">
+            <div class="tab-text">
+              <h3>Co-Create Sustainable Models</h3>
+              <p>
+                We collaborate with schools, universities, and corporate groups to expand our environmental and developmental campaigns. Let's combine our networks to design impactful community workshops.
+              </p>
+              <div class="tab-features">
+                <div class="feature-item">
+                  <i class="fa-solid fa-circle-check"></i>
+                  <div>
+                    <h5>Institutional Alliances</h5>
+                    <p>Setup local student NGO wings or drive awareness camps in your school or university.</p>
+                  </div>
+                </div>
+                <div class="feature-item">
+                  <i class="fa-solid fa-circle-check"></i>
+                  <div>
+                    <h5>CSR Collaborations</h5>
+                    <p>Align with our registered Section 8 frameworks to drive impact in sustainability and education.</p>
+                  </div>
+                </div>
+              </div>
+              <a href="#contact" class="btn btn-primary" id="partner-apply-btn">Inquire for Alliance</a>
+            </div>
+            <div class="tab-image">
+              <img src="assets/project_udaan.png" alt="Self-sufficiency craft training session">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Social Media Section -->
+  <section class="section section-bg-white" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        
+        <!-- Left: Info Panel -->
+        <div class="contact-info-panel reveal">
+          <h3>Get in Touch</h3>
+          <p>Do you have inquiries about our campaigns, volunteer schedules, or sponsorship options? Drop us an email or follow us on our channels.</p>
+          
+          <div class="contact-details-list">
+            <div class="contact-detail-item">
+              <div class="contact-icon-wrapper"><i class="fa-solid fa-location-dot"></i></div>
+              <div class="contact-detail-content">
+                <h5>Location</h5>
+                <p>Bilaspur, Chhattisgarh, India</p>
+              </div>
+            </div>
+            
+            <div class="contact-detail-item">
+              <div class="contact-icon-wrapper"><i class="fa-solid fa-envelope"></i></div>
+              <div class="contact-detail-content">
+                <h5>Email Support</h5>
+                <p><a href="mailto:inamigosfoundation@gmail.com">inamigosfoundation@gmail.com</a></p>
+              </div>
+            </div>
+            
+            <div class="contact-detail-item">
+              <div class="contact-icon-wrapper"><i class="fa-solid fa-globe"></i></div>
+              <div class="contact-detail-content">
+                <h5>Official Site</h5>
+                <p><a href="https://inamigosfoundation.org.in" target="_blank" rel="noopener">inamigosfoundation.org.in</a></p>
+              </div>
+            </div>
+          </div>
+          
+          <h4 class="social-title">Follow Our Footprint</h4>
+          <div class="social-icons">
+            <a href="https://www.linkedin.com/company/inamigos-foundation/" class="social-icon-btn" target="_blank" rel="noopener" aria-label="LinkedIn Profile"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://www.instagram.com/inamigos_foundation/" class="social-icon-btn" target="_blank" rel="noopener" aria-label="Instagram Profile"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://medium.com/@inamigosfoundation" class="social-icon-btn" target="_blank" rel="noopener" aria-label="Medium Profile"><i class="fa-brands fa-medium"></i></a>
+            <a href="https://www.quora.com/profile/InAmigos-Foundation" class="social-icon-btn" target="_blank" rel="noopener" aria-label="Quora Profile"><i class="fa-brands fa-quora"></i></a>
+          </div>
+        </div>
+        
+        <!-- Right: Form -->
+        <div class="contact-form-card reveal" style="transition-delay: 0.15s;">
+          <h3>Send a Message</h3>
+          <form id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="name" class="form-label">Your Name</label>
+              <input type="text" id="name" class="form-control" placeholder="Enter your full name" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="email" class="form-label">Email Address</label>
+              <input type="email" id="email" class="form-control" placeholder="name@domain.com" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="message" class="form-label">Your Message</label>
+              <textarea id="message" class="form-control" placeholder="How can we help you or how would you like to contribute?" required></textarea>
+            </div>
+            
+            <button type="submit" class="btn btn-primary" style="width: 100%;" id="form-submit-btn">Send Message <i class="fa-regular fa-paper-plane"></i></button>
+          </form>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Toast Notification Popup -->
+  <div id="toast" class="toast-msg">
+    <i class="fa-solid fa-circle-check"></i>
+    <span class="toast-text">Thank you! Your message was submitted successfully.</span>
+  </div>
+
+  <!-- Footer Section -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <h4 style="display: flex; align-items: center; gap: 10px;"><img src="assets/logo.png" alt="InAmigos Logo" style="height: 35px; width: 35px; object-fit: contain;"> InAmigos</h4>
+          <p style="font-size: 0.85rem; font-style: italic; color: var(--accent-color); margin-top: -10px; margin-bottom: 15px; font-weight: 600;">"Uniting Minds for Change"</p>
+          <p>
+            InAmigos Foundation is a registered Section 8 non-profit organization operating out of Bilaspur, Chhattisgarh. We collaborate with student volunteers nationwide to support child education, tree plantation, animal relief, and women vocational paths.
+          </p>
+        </div>
+        
+        <div class="footer-links">
+          <h5>Core Sections</h5>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#projects">Ongoing Projects</a></li>
+            <li><a href="#impact">Social Impact</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-links">
+          <h5>Get Involved</h5>
+          <ul>
+            <li><a href="#get-involved">Volunteering</a></li>
+            <li><a href="#get-involved">Internships</a></li>
+            <li><a href="https://inamigosfoundation.org.in" target="_blank" rel="noopener">Official Portal</a></li>
+            <li><a href="#contact">Contact Support</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-newsletter">
+          <h5>Stay Updated</h5>
+          <p>Subscribe to our periodic newsletter for ecological campaigns and volunteer schedules.</p>
+          <form class="newsletter-form" novalidate id="footer-newsletter-form">
+            <input type="email" class="newsletter-input" placeholder="Your email address" required aria-label="Newsletter Email Input">
+            <button type="submit" class="newsletter-btn" aria-label="Subscribe to newsletter"><i class="fa-solid fa-paper-plane"></i></button>
+          </form>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2026 InAmigos Foundation. All Rights Reserved. (Registered Section 8 NGO)</p>
+        <div class="footer-legal-links">
+          <a href="#" id="privacy-link">Privacy Policy</a>
+          <span>|</span>
+          <a href="#" id="terms-link">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
